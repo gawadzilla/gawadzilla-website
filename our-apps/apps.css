@@ -90,3 +90,9 @@ tbody th{color:var(--hi);font-weight:600}
   .app-head img{width:60px;height:60px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Arabic pages */
+[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{letter-spacing:0;line-height:1.4}
+[dir="rtl"] table{text-align:right}
+[dir="rtl"] .list li,[dir="rtl"] .card li{padding-left:0;padding-right:20px}
+[dir="rtl"] .list li::before,[dir="rtl"] .card li::before{left:auto;right:2px}
